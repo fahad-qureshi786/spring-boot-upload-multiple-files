@@ -12,6 +12,7 @@ target/
 .settings
 .springBeans
 .sts4-cache
+/uploads/
 
 ### IntelliJ IDEA ###
 .idea
@@ -28,4 +29,5 @@ target/
 build/
 
 ### VS Code ###
-.vscode/
+config.bat
+node_modules
